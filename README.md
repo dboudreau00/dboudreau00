@@ -3,7 +3,7 @@ I build security tools in three connected areas: Threat Research & RE, Defensive
 Research shows how attackers operate, the defensive tools act on it, and the enablement work lets an organization prove its controls are in place.
 
 
-**Enterprise Security Enablement.** [Conformiti](https://github.com/dboudreau00/Conformiti) is a self-hosted GRC platform for SOC 2, ISO 27001 and PCI DSS evidence. [Countersign](https://github.com/dboudreau00/Countersign) drafts cited answers to RFPs, RFIs and RFQs from your own documentation.
+**Enterprise Security Enablement.** [Conformiti](https://github.com/dboudreau00/Conformiti) is a self-hosted GRC platform for SOC 2, ISO 27001 and PCI DSS evidence. [Countersign](https://github.com/dboudreau00/Countersign) drafts cited answers to RFPs, RFIs and RFQs from your own documentation. [PIAno](https://github.com/dboudreau00/PIAno) runs privacy impact assessments for Quebec Law 25, PIPEDA and Ontario PHIPA, in English and French, from one offline HTML file.
 
 **Threat Research & RE.** [NocTORnal](https://github.com/dboudreau00/NocTORnal) turns actor aliases, infrastructure and evidence into a case graph that holds up in disclosure. [Reverse Engineering Textbook Labs](https://github.com/dboudreau00/Reverse-Engineering-Textbook-Labs) has the lab programs for a free beginner textbook.
 
