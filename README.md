@@ -17,7 +17,7 @@ Research shows how attackers operate, the defensive tools act on it, and the ena
 
 **Defensive Engineering.**
 
-- [BruceEDR](https://github.com/dboudreau00/BruceEDR-Framework) is an open-source Windows EDR that detects RATs and infostealers.
+- [BruceEDR](https://github.com/dboudreau00/BruceEDR-Framework) is an open-source Windows EDR/Detection Engineering Toolkit with multi model visualization.
 - [xlate](https://github.com/dboudreau00/xlate) translates fields between two systems without either one holding the other's credentials.
 
 
